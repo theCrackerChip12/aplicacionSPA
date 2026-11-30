@@ -1,0 +1,9 @@
+.contenedor-carta{
+    width: 400px;
+    padding: 10px;
+    background-color: rgb(255, 202, 26);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
